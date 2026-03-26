@@ -1,0 +1,49 @@
+/* Colors and fonts */
+.container {
+width: 800px; 
+margin: 30px auto; 
+  
+  }
+
+h2 {
+	color:rgb(100, 100, 100);
+	font-family: arial;
+}
+
+.card-white {
+background: rgb(230, 230, 230);
+color: rgb(30, 30, 30);
+font-family: helvetica; 
+font-size: 16px;
+padding: 60px;
+margin: 50px;
+box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+border-radius: 5px;
+text-align: center;}
+
+h1 { color: #2890EB
+
+} 
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  padding: 0;
+}
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+button {
+  background-color: #6c63ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+
